@@ -57,7 +57,7 @@ The app is deployable on Streamlit Community Cloud after the repository is pushe
 
 GitHub repository and live app links are added here after publishing:
 
-- GitHub: _pending publication_
+- GitHub: [Mercari NLP Classification](https://github.com/Usmanalicui/Mercari-NLP-Classification)
 - Streamlit app: _pending deployment_
 
 ## Project files
