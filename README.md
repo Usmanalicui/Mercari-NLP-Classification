@@ -53,12 +53,12 @@ For the Linear SVM, the app displays decision margins and labels them as uncalib
 
 ## Deployment
 
-The app is deployable on Streamlit Community Cloud after the repository is pushed to GitHub and the generated files in `artifacts/` are included. Select Python 3.11 in the deployment's advanced settings, select `app.py` as the entry point, and deploy. Keep the raw Kaggle TSV out of Git; `.gitignore` excludes it. The saved model and vectorizer together are about 32 MB.
+The public app is deployed on Streamlit Community Cloud with Python 3.11 and `app.py` as the entry point. Keep the raw Kaggle TSV out of Git; `.gitignore` excludes it. The saved model and vectorizer together are about 32 MB.
 
-GitHub repository and live app links are added here after publishing:
+Project links:
 
 - GitHub: [Mercari NLP Classification](https://github.com/Usmanalicui/Mercari-NLP-Classification)
-- Streamlit app: _pending deployment_
+- Streamlit app: [Mercari Product Category Finder](https://mercari-nlp-classification-fucbutxusvz3ckypbxivea.streamlit.app)
 
 ## Project files
 
