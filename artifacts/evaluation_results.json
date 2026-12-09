@@ -1,0 +1,1289 @@
+{
+  "dataset": {
+    "dataset_name": "Mercari Price Suggestion Challenge training data",
+    "source_url": "https://www.kaggle.com/competitions/mercari-price-suggestion-challenge",
+    "input_file": "Price Suggestion Challange.tsv",
+    "file_size_bytes": 337809843,
+    "record_count": 1482535,
+    "columns": [
+      "train_id",
+      "name",
+      "item_condition_id",
+      "category_name",
+      "brand_name",
+      "price",
+      "shipping",
+      "item_description"
+    ],
+    "input_text_columns": [
+      "name",
+      "brand_name",
+      "item_description"
+    ],
+    "original_target_column": "category_name",
+    "missing_or_blank_values_by_column": {
+      "train_id": 0,
+      "name": 0,
+      "item_condition_id": 0,
+      "category_name": 6327,
+      "brand_name": 632682,
+      "price": 0,
+      "shipping": 0,
+      "item_description": 4
+    },
+    "main_category_count": 10,
+    "main_category_distribution": {
+      "Women": 664385,
+      "Beauty": 207828,
+      "Kids": 171689,
+      "Electronics": 122690,
+      "Men": 93680,
+      "Home": 67871,
+      "Vintage & Collectibles": 46530,
+      "Other": 45351,
+      "Handmade": 30842,
+      "Sports & Outdoors": 25342
+    },
+    "two_level_category_count": 138,
+    "two_level_category_distribution": {
+      "Beauty/Makeup": 124624,
+      "Women/Athletic Apparel": 123457,
+      "Women/Tops & Blouses": 106960,
+      "Women/Shoes": 77654,
+      "Kids/Toys": 57709,
+      "Women/Jewelry": 56837,
+      "Electronics/Cell Phones & Accessories": 53290,
+      "Women/Women's Handbags": 45862,
+      "Women/Dresses": 45758,
+      "Women/Women's Accessories": 42350,
+      "Electronics/Video Games & Consoles": 35971,
+      "Women/Sweaters": 34312,
+      "Women/Underwear": 33784,
+      "Women/Jeans": 32338,
+      "Beauty/Skin Care": 29838,
+      "Home/Home D\u00e9cor": 25188,
+      "Beauty/Fragrance": 24294,
+      "Men/Shoes": 22798,
+      "Home/Kitchen & Dining": 21954,
+      "Men/Tops": 20591,
+      "Men/Men's Accessories": 18672,
+      "Kids/Girls 2T-5T": 18448,
+      "Women/Swimwear": 18420,
+      "Kids/Girls 0-24 Mos": 17878,
+      "Kids/Boys 0-24 Mos": 15372,
+      "Kids/Girls (4+)": 15243,
+      "Women/Coats & Jackets": 15087,
+      "Kids/Boys (4+)": 14747,
+      "Kids/Boys 2T-5T": 14382,
+      "Beauty/Tools & Accessories": 13055,
+      "Electronics/Media": 11602,
+      "Other/Daily & Travel items": 11441,
+      "Men/Athletic Apparel": 10926,
+      "Women/Skirts": 10625,
+      "Other/Office supplies": 10492,
+      "Electronics/TV, Audio & Surveillance": 9123,
+      "Women/Pants": 8408,
+      "Men/Sweats & Hoodies": 8275,
+      "Sports & Outdoors/Exercise": 8007,
+      "Other/Other": 7933,
+      "Other/Books": 7794,
+      "Beauty/Hair Care": 7770,
+      "Beauty/Bath & Body": 7758,
+      "Electronics/Computers & Tablets": 7439,
+      "Vintage & Collectibles/Toy": 7340,
+      "Women/Other": 7264,
+      "Vintage & Collectibles/Trading Cards": 6483,
+      "Sports & Outdoors/Fan Shop": 6272,
+      "Handmade/Paper Goods": 6208,
+      "Vintage & Collectibles/Antique": 6093,
+      "Handmade/Accessories": 5955,
+      "Vintage & Collectibles/Collectibles": 5811,
+      "Handmade/Clothing": 5638,
+      "Home/Seasonal D\u00e9cor": 4867,
+      "Kids/Feeding": 4519,
+      "Sports & Outdoors/Outdoors": 4320,
+      "Home/Bedding": 4229,
+      "Electronics/Cameras & Photography": 3976,
+      "Other/Pet Supplies": 3960,
+      "Men/Jeans": 3792,
+      "Kids/Diapering": 3559,
+      "Women/Maternity": 3358,
+      "Men/Coats & Jackets": 3304,
+      "Handmade/Bags and Purses": 3175,
+      "Vintage & Collectibles/Bags and Purses": 3163,
+      "Kids/Gear": 2999,
+      "Sports & Outdoors/Apparel": 2918,
+      "Home/Storage & Organization": 2879,
+      "Vintage & Collectibles/Electronics": 2729,
+      "Vintage & Collectibles/Clothing": 2692,
+      "Home/Home Appliances": 2587,
+      "Vintage & Collectibles/Jewelry": 2527,
+      "Other/Automotive": 2480,
+      "Handmade/Jewelry": 2399,
+      "Home/Cleaning Supplies": 2367,
+      "Vintage & Collectibles/Accessories": 2258,
+      "Sports & Outdoors/Team Sports": 2121,
+      "Women/Suits & Blazers": 1911,
+      "Vintage & Collectibles/Serving": 1886,
+      "Vintage & Collectibles/Housewares": 1732,
+      "Kids/Nursery": 1678,
+      "Vintage & Collectibles/Book": 1642,
+      "Men/Shorts": 1466,
+      "Men/Sweaters": 1440,
+      "Home/Artwork": 1264,
+      "Handmade/Children": 1242,
+      "Home/Bath": 1192,
+      "Vintage & Collectibles/Supplies": 1112,
+      "Kids/Other": 1038,
+      "Other/Musical instruments": 1032,
+      "Kids/Car Seats & Accessories": 920,
+      "Men/Pants": 906,
+      "Kids/Pregnancy & Maternity": 874,
+      "Men/Other": 871,
+      "Handmade/Music": 867,
+      "Sports & Outdoors/Golf": 801,
+      "Electronics/Other": 773,
+      "Kids/Bathing & Skin Care": 744,
+      "Home/Kids' Home Store": 675,
+      "Handmade/Art": 656,
+      "Handmade/Weddings": 611,
+      "Handmade/Glass": 592,
+      "Kids/Health & Baby Care": 547,
+      "Sports & Outdoors/Footwear": 540,
+      "Electronics/Car Audio, Video & GPS": 516,
+      "Men/Swimwear": 504,
+      "Home/Other": 503,
+      "Beauty/Other": 489,
+      "Vintage & Collectibles/Home Decor": 477,
+      "Kids/Strollers": 477,
+      "Handmade/Toys": 449,
+      "Handmade/Housewares": 431,
+      "Vintage & Collectibles/Other": 410,
+      "Kids/Safety": 400,
+      "Handmade/Other": 373,
+      "Sports & Outdoors/Other": 363,
+      "Handmade/Holidays": 325,
+      "Handmade/Others": 309,
+      "Handmade/Needlecraft": 271,
+      "Handmade/Pets": 261,
+      "Handmade/Crochet": 234,
+      "Other/Magazines": 219,
+      "Handmade/Patterns": 202,
+      "Home/Furniture": 166,
+      "Vintage & Collectibles/Paper Ephemera": 165,
+      "Handmade/Knitting": 163,
+      "Kids/Potty Training": 155,
+      "Handmade/Woodworking": 121,
+      "Handmade/Geekery": 110,
+      "Men/Blazers & Sport Coats": 69,
+      "Men/Suits": 66,
+      "Handmade/Candles": 64,
+      "Handmade/Ceramics and Pottery": 57,
+      "Handmade/Dolls and Miniatures": 49,
+      "Handmade/Books and Zines": 46,
+      "Handmade/Quilts": 31,
+      "Vintage & Collectibles/Furniture": 10,
+      "Handmade/Furniture": 3
+    },
+    "duplicate_content_records": 1173,
+    "duplicate_definition": "Repeated name + brand_name + item_description + category_name; train_id excluded.",
+    "description_placeholder_count": 82494,
+    "text_character_lengths": {
+      "name": {
+        "min": 1,
+        "max": 43,
+        "mean": 25.79
+      },
+      "brand_name": {
+        "min": 0,
+        "max": 39,
+        "mean": 5.16
+      },
+      "item_description": {
+        "min": 0,
+        "max": 1046,
+        "mean": 145.71
+      }
+    },
+    "rare_child_threshold": 5000,
+    "retained_child_category_count": 53,
+    "variable_depth_target_class_count": 63,
+    "variable_depth_target_distribution": {
+      "Beauty/Makeup": 124624,
+      "Women/Athletic Apparel": 123457,
+      "Women/Tops & Blouses": 106960,
+      "Women/Shoes": 77654,
+      "Kids/Toys": 57709,
+      "Women/Jewelry": 56837,
+      "Electronics/Cell Phones & Accessories": 53290,
+      "Women/Women's Handbags": 45862,
+      "Women/Dresses": 45758,
+      "Women/Women's Accessories": 42350,
+      "Electronics/Video Games & Consoles": 35971,
+      "Women/Sweaters": 34312,
+      "Women/Underwear": 33784,
+      "Women/Jeans": 32338,
+      "Beauty/Skin Care": 29838,
+      "Home/Home D\u00e9cor": 25188,
+      "Beauty/Fragrance": 24294,
+      "Men/Shoes": 22798,
+      "Home/Kitchen & Dining": 21954,
+      "Vintage & Collectibles": 20803,
+      "Home": 20729,
+      "Men/Tops": 20591,
+      "Men/Men's Accessories": 18672,
+      "Kids/Girls 2T-5T": 18448,
+      "Women/Swimwear": 18420,
+      "Kids": 17910,
+      "Kids/Girls 0-24 Mos": 17878,
+      "Kids/Boys 0-24 Mos": 15372,
+      "Kids/Girls (4+)": 15243,
+      "Women/Coats & Jackets": 15087,
+      "Kids/Boys (4+)": 14747,
+      "Kids/Boys 2T-5T": 14382,
+      "Beauty/Tools & Accessories": 13055,
+      "Handmade": 13041,
+      "Men": 12418,
+      "Electronics/Media": 11602,
+      "Other/Daily & Travel items": 11441,
+      "Sports & Outdoors": 11063,
+      "Men/Athletic Apparel": 10926,
+      "Women/Skirts": 10625,
+      "Other/Office supplies": 10492,
+      "Electronics/TV, Audio & Surveillance": 9123,
+      "Women/Pants": 8408,
+      "Men/Sweats & Hoodies": 8275,
+      "Sports & Outdoors/Exercise": 8007,
+      "Other/Other": 7933,
+      "Other/Books": 7794,
+      "Beauty/Hair Care": 7770,
+      "Beauty/Bath & Body": 7758,
+      "Other": 7691,
+      "Electronics/Computers & Tablets": 7439,
+      "Vintage & Collectibles/Toy": 7340,
+      "Women/Other": 7264,
+      "Vintage & Collectibles/Trading Cards": 6483,
+      "Sports & Outdoors/Fan Shop": 6272,
+      "Handmade/Paper Goods": 6208,
+      "Vintage & Collectibles/Antique": 6093,
+      "Handmade/Accessories": 5955,
+      "Vintage & Collectibles/Collectibles": 5811,
+      "Handmade/Clothing": 5638,
+      "Women": 5269,
+      "Electronics": 5265,
+      "Beauty": 489
+    }
+  },
+  "input_text_columns": [
+    "name",
+    "brand_name",
+    "item_description"
+  ],
+  "original_target_column": "category_name",
+  "target_definition": "The two-level category path is retained when its full-data count is at least 5,000; otherwise its examples receive the main-category label.",
+  "preprocessing": [
+    "Fill blank brand_name with the token 'unknown brand'; missing title/description become empty text.",
+    "Unescape HTML entities, normalize Unicode (NFKC), remove HTML tags, replace URLs with URL, lowercase and normalize whitespace.",
+    "Treat the 'No description yet' placeholder as an empty description.",
+    "Join product name, brand and item description into one document.",
+    "Use TF-IDF word unigrams and bigrams, English stop-word filtering, min_df=3 and a 120,000 feature cap."
+  ],
+  "duplicate_rows_removed_from_sample": 65,
+  "sampling": {
+    "method": "Uniform random sampling within each variable-depth target class using exact stratified quotas.",
+    "requested_rows": 300000,
+    "sampled_unique_content_rows": 299935,
+    "training_rows": 239948,
+    "validation_rows": 59987,
+    "validation_fraction": 0.2,
+    "random_seed": 42
+  },
+  "tfidf": {
+    "vocabulary_size": 120000,
+    "matrix_dtype": "float32"
+  },
+  "models_compared": {
+    "Multinomial Naive Bayes": {
+      "main_category": {
+        "accuracy": 0.8078416990347909,
+        "precision_macro": 0.6708509397471882,
+        "recall_macro": 0.7629432155944407,
+        "f1_macro": 0.7020651029638151,
+        "precision_weighted": 0.8534306616703676,
+        "recall_weighted": 0.8078416990347909,
+        "f1_weighted": 0.8219226749853973
+      },
+      "variable_depth_category": {
+        "accuracy": 0.6803974194408788,
+        "precision_macro": 0.5801148258137969,
+        "recall_macro": 0.654133045407975,
+        "f1_macro": 0.5989942063722138,
+        "precision_weighted": 0.7341984831069576,
+        "recall_weighted": 0.6803974194408788,
+        "f1_weighted": 0.6902939695731641
+      },
+      "main_classification_report": {
+        "Beauty": {
+          "precision": 0.9662866844530682,
+          "recall": 0.9434051622069619,
+          "f1-score": 0.9547088425593099,
+          "support": 8446.0
+        },
+        "Electronics": {
+          "precision": 0.9301725848046023,
+          "recall": 0.9406218655967904,
+          "f1-score": 0.9353680430879713,
+          "support": 4985.0
+        },
+        "Handmade": {
+          "precision": 0.30121396054628224,
+          "recall": 0.6336791699920191,
+          "f1-score": 0.40833119053741324,
+          "support": 1253.0
+        },
+        "Home": {
+          "precision": 0.744595942800133,
+          "recall": 0.8115259151866618,
+          "f1-score": 0.7766215747485259,
+          "support": 2759.0
+        },
+        "Kids": {
+          "precision": 0.8234635083226632,
+          "recall": 0.7372116349047142,
+          "f1-score": 0.7779541846223633,
+          "support": 6979.0
+        },
+        "Men": {
+          "precision": 0.5136428913355673,
+          "recall": 0.8453256302521008,
+          "f1-score": 0.6390074441687345,
+          "support": 3808.0
+        },
+        "Other": {
+          "precision": 0.5871248789932236,
+          "recall": 0.6585233441910966,
+          "f1-score": 0.6207778915046059,
+          "support": 1842.0
+        },
+        "Sports & Outdoors": {
+          "precision": 0.47235494880546075,
+          "recall": 0.6718446601941748,
+          "f1-score": 0.5547094188376753,
+          "support": 1030.0
+        },
+        "Vintage & Collectibles": {
+          "precision": 0.40945454545454546,
+          "recall": 0.5954521417239556,
+          "f1-score": 0.4852402499461323,
+          "support": 1891.0
+        },
+        "Women": {
+          "precision": 0.9601994519563362,
+          "recall": 0.7918426316959324,
+          "f1-score": 0.8679321896254187,
+          "support": 26994.0
+        },
+        "accuracy": 0.8078416990347909,
+        "macro avg": {
+          "precision": 0.6708509397471882,
+          "recall": 0.7629432155944407,
+          "f1-score": 0.7020651029638151,
+          "support": 59987.0
+        },
+        "weighted avg": {
+          "precision": 0.8534306616703676,
+          "recall": 0.8078416990347909,
+          "f1-score": 0.8219226749853973,
+          "support": 59987.0
+        }
+      },
+      "variable_depth_classification_report": {
+        "Beauty": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 20.0
+        },
+        "Beauty/Bath & Body": {
+          "precision": 0.44751381215469616,
+          "recall": 0.7714285714285715,
+          "f1-score": 0.5664335664335665,
+          "support": 315.0
+        },
+        "Beauty/Fragrance": {
+          "precision": 0.7901740020470829,
+          "recall": 0.7821681864235056,
+          "f1-score": 0.7861507128309573,
+          "support": 987.0
+        },
+        "Beauty/Hair Care": {
+          "precision": 0.8282208588957055,
+          "recall": 0.8544303797468354,
+          "f1-score": 0.8411214953271028,
+          "support": 316.0
+        },
+        "Beauty/Makeup": {
+          "precision": 0.9662848497946834,
+          "recall": 0.8827245804540967,
+          "f1-score": 0.922616591002889,
+          "support": 5065.0
+        },
+        "Beauty/Skin Care": {
+          "precision": 0.7730769230769231,
+          "recall": 0.6628194558944766,
+          "f1-score": 0.7137150466045273,
+          "support": 1213.0
+        },
+        "Beauty/Tools & Accessories": {
+          "precision": 0.5977175463623395,
+          "recall": 0.7905660377358491,
+          "f1-score": 0.6807473598700243,
+          "support": 530.0
+        },
+        "Electronics": {
+          "precision": 0.6653061224489796,
+          "recall": 0.7616822429906542,
+          "f1-score": 0.710239651416122,
+          "support": 214.0
+        },
+        "Electronics/Cell Phones & Accessories": {
+          "precision": 0.9245754245754245,
+          "recall": 0.8553604436229205,
+          "f1-score": 0.8886221795487278,
+          "support": 2164.0
+        },
+        "Electronics/Computers & Tablets": {
+          "precision": 0.6343825665859564,
+          "recall": 0.8675496688741722,
+          "f1-score": 0.7328671328671329,
+          "support": 302.0
+        },
+        "Electronics/Media": {
+          "precision": 0.9276807980049875,
+          "recall": 0.788135593220339,
+          "f1-score": 0.852233676975945,
+          "support": 472.0
+        },
+        "Electronics/TV, Audio & Surveillance": {
+          "precision": 0.61328125,
+          "recall": 0.8463611859838275,
+          "f1-score": 0.711211778029445,
+          "support": 371.0
+        },
+        "Electronics/Video Games & Consoles": {
+          "precision": 0.9148501362397821,
+          "recall": 0.9186046511627907,
+          "f1-score": 0.9167235494880546,
+          "support": 1462.0
+        },
+        "Handmade": {
+          "precision": 0.22345890410958905,
+          "recall": 0.49245283018867925,
+          "f1-score": 0.30742049469964666,
+          "support": 530.0
+        },
+        "Handmade/Accessories": {
+          "precision": 0.28640776699029125,
+          "recall": 0.731404958677686,
+          "f1-score": 0.4116279069767442,
+          "support": 242.0
+        },
+        "Handmade/Clothing": {
+          "precision": 0.3620178041543027,
+          "recall": 0.5327510917030568,
+          "f1-score": 0.43109540636042404,
+          "support": 229.0
+        },
+        "Handmade/Paper Goods": {
+          "precision": 0.3723196881091618,
+          "recall": 0.7579365079365079,
+          "f1-score": 0.4993464052287582,
+          "support": 252.0
+        },
+        "Home": {
+          "precision": 0.5702179176755447,
+          "recall": 0.5587188612099644,
+          "f1-score": 0.5644098262432594,
+          "support": 843.0
+        },
+        "Home/Home D\u00e9cor": {
+          "precision": 0.6354635463546354,
+          "recall": 0.689453125,
+          "f1-score": 0.6613583138173302,
+          "support": 1024.0
+        },
+        "Home/Kitchen & Dining": {
+          "precision": 0.6869158878504673,
+          "recall": 0.8239910313901345,
+          "f1-score": 0.7492354740061162,
+          "support": 892.0
+        },
+        "Kids": {
+          "precision": 0.7577235772357723,
+          "recall": 0.6401098901098901,
+          "f1-score": 0.6939687267311988,
+          "support": 728.0
+        },
+        "Kids/Boys (4+)": {
+          "precision": 0.5467625899280576,
+          "recall": 0.3806343906510851,
+          "f1-score": 0.44881889763779526,
+          "support": 599.0
+        },
+        "Kids/Boys 0-24 Mos": {
+          "precision": 0.6459627329192547,
+          "recall": 0.6656,
+          "f1-score": 0.6556343577620173,
+          "support": 625.0
+        },
+        "Kids/Boys 2T-5T": {
+          "precision": 0.4864864864864865,
+          "recall": 0.6461538461538462,
+          "f1-score": 0.5550660792951542,
+          "support": 585.0
+        },
+        "Kids/Girls (4+)": {
+          "precision": 0.47368421052631576,
+          "recall": 0.45,
+          "f1-score": 0.46153846153846156,
+          "support": 620.0
+        },
+        "Kids/Girls 0-24 Mos": {
+          "precision": 0.6354556803995006,
+          "recall": 0.7001375515818432,
+          "f1-score": 0.6662303664921466,
+          "support": 727.0
+        },
+        "Kids/Girls 2T-5T": {
+          "precision": 0.5010940919037199,
+          "recall": 0.6114819759679573,
+          "f1-score": 0.5508117859290439,
+          "support": 749.0
+        },
+        "Kids/Toys": {
+          "precision": 0.857813547954393,
+          "recall": 0.5451832907075874,
+          "f1-score": 0.6666666666666666,
+          "support": 2346.0
+        },
+        "Men": {
+          "precision": 0.41824644549763035,
+          "recall": 0.699009900990099,
+          "f1-score": 0.5233506300963677,
+          "support": 505.0
+        },
+        "Men/Athletic Apparel": {
+          "precision": 0.35177865612648224,
+          "recall": 0.6013513513513513,
+          "f1-score": 0.44389027431421446,
+          "support": 444.0
+        },
+        "Men/Men's Accessories": {
+          "precision": 0.5431841831425598,
+          "recall": 0.6877470355731226,
+          "f1-score": 0.6069767441860465,
+          "support": 759.0
+        },
+        "Men/Shoes": {
+          "precision": 0.46420581655480986,
+          "recall": 0.895361380798274,
+          "f1-score": 0.6114180478821363,
+          "support": 927.0
+        },
+        "Men/Sweats & Hoodies": {
+          "precision": 0.333843797856049,
+          "recall": 0.6488095238095238,
+          "f1-score": 0.4408493427704752,
+          "support": 336.0
+        },
+        "Men/Tops": {
+          "precision": 0.5007923930269413,
+          "recall": 0.7550776583034647,
+          "f1-score": 0.6021915197713197,
+          "support": 837.0
+        },
+        "Other": {
+          "precision": 0.5833333333333334,
+          "recall": 0.5143769968051118,
+          "f1-score": 0.5466893039049237,
+          "support": 313.0
+        },
+        "Other/Books": {
+          "precision": 0.6307277628032345,
+          "recall": 0.740506329113924,
+          "f1-score": 0.6812227074235808,
+          "support": 316.0
+        },
+        "Other/Daily & Travel items": {
+          "precision": 0.5384615384615384,
+          "recall": 0.7526881720430108,
+          "f1-score": 0.6278026905829597,
+          "support": 465.0
+        },
+        "Other/Office supplies": {
+          "precision": 0.6819085487077535,
+          "recall": 0.8051643192488263,
+          "f1-score": 0.7384284176533907,
+          "support": 426.0
+        },
+        "Other/Other": {
+          "precision": 0.16917293233082706,
+          "recall": 0.13975155279503104,
+          "f1-score": 0.15306122448979592,
+          "support": 322.0
+        },
+        "Sports & Outdoors": {
+          "precision": 0.44505494505494503,
+          "recall": 0.54,
+          "f1-score": 0.4879518072289157,
+          "support": 450.0
+        },
+        "Sports & Outdoors/Exercise": {
+          "precision": 0.5326315789473685,
+          "recall": 0.7784615384615384,
+          "f1-score": 0.6325,
+          "support": 325.0
+        },
+        "Sports & Outdoors/Fan Shop": {
+          "precision": 0.3963963963963964,
+          "recall": 0.6901960784313725,
+          "f1-score": 0.5035765379113019,
+          "support": 255.0
+        },
+        "Vintage & Collectibles": {
+          "precision": 0.28556263269639065,
+          "recall": 0.31796690307328607,
+          "f1-score": 0.30089485458612975,
+          "support": 846.0
+        },
+        "Vintage & Collectibles/Antique": {
+          "precision": 0.25770308123249297,
+          "recall": 0.3709677419354839,
+          "f1-score": 0.30413223140495865,
+          "support": 248.0
+        },
+        "Vintage & Collectibles/Collectibles": {
+          "precision": 0.289544235924933,
+          "recall": 0.4576271186440678,
+          "f1-score": 0.35467980295566504,
+          "support": 236.0
+        },
+        "Vintage & Collectibles/Toy": {
+          "precision": 0.2900976290097629,
+          "recall": 0.697986577181208,
+          "f1-score": 0.4098522167487685,
+          "support": 298.0
+        },
+        "Vintage & Collectibles/Trading Cards": {
+          "precision": 0.6814404432132964,
+          "recall": 0.935361216730038,
+          "f1-score": 0.7884615384615384,
+          "support": 263.0
+        },
+        "Women": {
+          "precision": 0.5399239543726235,
+          "recall": 0.6635514018691588,
+          "f1-score": 0.5953878406708596,
+          "support": 214.0
+        },
+        "Women/Athletic Apparel": {
+          "precision": 0.8385535307517085,
+          "recall": 0.5870041857683875,
+          "f1-score": 0.6905850627271661,
+          "support": 5017.0
+        },
+        "Women/Coats & Jackets": {
+          "precision": 0.6234676007005254,
+          "recall": 0.5807504078303426,
+          "f1-score": 0.6013513513513513,
+          "support": 613.0
+        },
+        "Women/Dresses": {
+          "precision": 0.752022846263684,
+          "recall": 0.849919311457773,
+          "f1-score": 0.797979797979798,
+          "support": 1859.0
+        },
+        "Women/Jeans": {
+          "precision": 0.6833463643471462,
+          "recall": 0.665144596651446,
+          "f1-score": 0.6741226378711916,
+          "support": 1314.0
+        },
+        "Women/Jewelry": {
+          "precision": 0.9512874043145442,
+          "recall": 0.5917748917748917,
+          "f1-score": 0.7296503869762476,
+          "support": 2310.0
+        },
+        "Women/Other": {
+          "precision": 0.09956709956709957,
+          "recall": 0.07796610169491526,
+          "f1-score": 0.08745247148288973,
+          "support": 295.0
+        },
+        "Women/Pants": {
+          "precision": 0.29838709677419356,
+          "recall": 0.5409356725146199,
+          "f1-score": 0.38461538461538464,
+          "support": 342.0
+        },
+        "Women/Shoes": {
+          "precision": 0.9380242311276794,
+          "recall": 0.6382371591629676,
+          "f1-score": 0.7596226415094339,
+          "support": 3154.0
+        },
+        "Women/Skirts": {
+          "precision": 0.6256410256410256,
+          "recall": 0.8472222222222222,
+          "f1-score": 0.7197640117994101,
+          "support": 432.0
+        },
+        "Women/Sweaters": {
+          "precision": 0.6289893617021277,
+          "recall": 0.6786226685796269,
+          "f1-score": 0.6528640441683919,
+          "support": 1394.0
+        },
+        "Women/Swimwear": {
+          "precision": 0.8035714285714286,
+          "recall": 0.8422459893048129,
+          "f1-score": 0.8224543080939948,
+          "support": 748.0
+        },
+        "Women/Tops & Blouses": {
+          "precision": 0.8518638573743922,
+          "recall": 0.6048331415420023,
+          "f1-score": 0.7074024226110364,
+          "support": 4345.0
+        },
+        "Women/Underwear": {
+          "precision": 0.7204559088182364,
+          "recall": 0.8747268754552076,
+          "f1-score": 0.7901315789473684,
+          "support": 1373.0
+        },
+        "Women/Women's Accessories": {
+          "precision": 0.8634146341463415,
+          "recall": 0.41138872748402094,
+          "f1-score": 0.5572609208972845,
+          "support": 1721.0
+        },
+        "Women/Women's Handbags": {
+          "precision": 0.8097826086956522,
+          "recall": 0.7198067632850241,
+          "f1-score": 0.7621483375959079,
+          "support": 1863.0
+        },
+        "accuracy": 0.6803974194408788,
+        "macro avg": {
+          "precision": 0.5801148258137969,
+          "recall": 0.654133045407975,
+          "f1-score": 0.5989942063722138,
+          "support": 59987.0
+        },
+        "weighted avg": {
+          "precision": 0.7341984831069576,
+          "recall": 0.6803974194408788,
+          "f1-score": 0.6902939695731641,
+          "support": 59987.0
+        }
+      }
+    },
+    "Linear SVM": {
+      "main_category": {
+        "accuracy": 0.872555720406088,
+        "precision_macro": 0.747820771333929,
+        "recall_macro": 0.7642923080903246,
+        "f1_macro": 0.7556223885692493,
+        "precision_weighted": 0.875401205853214,
+        "recall_weighted": 0.872555720406088,
+        "f1_weighted": 0.8737363778594234
+      },
+      "variable_depth_category": {
+        "accuracy": 0.7768016403554103,
+        "precision_macro": 0.6734636984953876,
+        "recall_macro": 0.6902022650701929,
+        "f1_macro": 0.6807614752518388,
+        "precision_weighted": 0.7778468682363902,
+        "recall_weighted": 0.7768016403554103,
+        "f1_weighted": 0.7766006905154149
+      },
+      "main_classification_report": {
+        "Beauty": {
+          "precision": 0.9587531112954841,
+          "recall": 0.9577314705185886,
+          "f1-score": 0.9582420185985903,
+          "support": 8446.0
+        },
+        "Electronics": {
+          "precision": 0.935062363888339,
+          "recall": 0.9474423269809429,
+          "f1-score": 0.9412116381028298,
+          "support": 4985.0
+        },
+        "Handmade": {
+          "precision": 0.4989231873653984,
+          "recall": 0.5546687948922586,
+          "f1-score": 0.5253212396069539,
+          "support": 1253.0
+        },
+        "Home": {
+          "precision": 0.7725544417559627,
+          "recall": 0.8100761145342515,
+          "f1-score": 0.7908704883227177,
+          "support": 2759.0
+        },
+        "Kids": {
+          "precision": 0.8612845673505798,
+          "recall": 0.8300616134116635,
+          "f1-score": 0.8453848960233491,
+          "support": 6979.0
+        },
+        "Men": {
+          "precision": 0.7312680115273775,
+          "recall": 0.7996323529411765,
+          "f1-score": 0.76392373306573,
+          "support": 3808.0
+        },
+        "Other": {
+          "precision": 0.6472408457968025,
+          "recall": 0.6813246471226927,
+          "f1-score": 0.6638455435070088,
+          "support": 1842.0
+        },
+        "Sports & Outdoors": {
+          "precision": 0.6229665071770335,
+          "recall": 0.6320388349514563,
+          "f1-score": 0.6274698795180723,
+          "support": 1030.0
+        },
+        "Vintage & Collectibles": {
+          "precision": 0.5090137857900318,
+          "recall": 0.5076679005817029,
+          "f1-score": 0.5083399523431295,
+          "support": 1891.0
+        },
+        "Women": {
+          "precision": 0.9411408913922806,
+          "recall": 0.9222790249685116,
+          "f1-score": 0.9316144966041124,
+          "support": 26994.0
+        },
+        "accuracy": 0.872555720406088,
+        "macro avg": {
+          "precision": 0.747820771333929,
+          "recall": 0.7642923080903246,
+          "f1-score": 0.7556223885692493,
+          "support": 59987.0
+        },
+        "weighted avg": {
+          "precision": 0.875401205853214,
+          "recall": 0.872555720406088,
+          "f1-score": 0.8737363778594234,
+          "support": 59987.0
+        }
+      },
+      "variable_depth_classification_report": {
+        "Beauty": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 20.0
+        },
+        "Beauty/Bath & Body": {
+          "precision": 0.5994236311239193,
+          "recall": 0.6603174603174603,
+          "f1-score": 0.6283987915407855,
+          "support": 315.0
+        },
+        "Beauty/Fragrance": {
+          "precision": 0.8281092012133469,
+          "recall": 0.8297872340425532,
+          "f1-score": 0.8289473684210527,
+          "support": 987.0
+        },
+        "Beauty/Hair Care": {
+          "precision": 0.8379204892966361,
+          "recall": 0.8670886075949367,
+          "f1-score": 0.8522550544323484,
+          "support": 316.0
+        },
+        "Beauty/Makeup": {
+          "precision": 0.9455198563161046,
+          "recall": 0.9354392892398815,
+          "f1-score": 0.9404525605398968,
+          "support": 5065.0
+        },
+        "Beauty/Skin Care": {
+          "precision": 0.7740303541315345,
+          "recall": 0.7568013190436933,
+          "f1-score": 0.7653188828678616,
+          "support": 1213.0
+        },
+        "Beauty/Tools & Accessories": {
+          "precision": 0.6935201401050788,
+          "recall": 0.7471698113207547,
+          "f1-score": 0.7193460490463215,
+          "support": 530.0
+        },
+        "Electronics": {
+          "precision": 0.7922705314009661,
+          "recall": 0.7663551401869159,
+          "f1-score": 0.7790973871733967,
+          "support": 214.0
+        },
+        "Electronics/Cell Phones & Accessories": {
+          "precision": 0.9293119698397738,
+          "recall": 0.911275415896488,
+          "f1-score": 0.920205319645357,
+          "support": 2164.0
+        },
+        "Electronics/Computers & Tablets": {
+          "precision": 0.7753846153846153,
+          "recall": 0.8344370860927153,
+          "f1-score": 0.8038277511961722,
+          "support": 302.0
+        },
+        "Electronics/Media": {
+          "precision": 0.8385826771653543,
+          "recall": 0.902542372881356,
+          "f1-score": 0.8693877551020408,
+          "support": 472.0
+        },
+        "Electronics/TV, Audio & Surveillance": {
+          "precision": 0.7078384798099763,
+          "recall": 0.8032345013477089,
+          "f1-score": 0.7525252525252525,
+          "support": 371.0
+        },
+        "Electronics/Video Games & Consoles": {
+          "precision": 0.912125340599455,
+          "recall": 0.9158686730506156,
+          "f1-score": 0.9139931740614334,
+          "support": 1462.0
+        },
+        "Handmade": {
+          "precision": 0.39421338155515373,
+          "recall": 0.41132075471698115,
+          "f1-score": 0.4025854108956602,
+          "support": 530.0
+        },
+        "Handmade/Accessories": {
+          "precision": 0.5179856115107914,
+          "recall": 0.5950413223140496,
+          "f1-score": 0.5538461538461539,
+          "support": 242.0
+        },
+        "Handmade/Clothing": {
+          "precision": 0.504,
+          "recall": 0.5502183406113537,
+          "f1-score": 0.5260960334029228,
+          "support": 229.0
+        },
+        "Handmade/Paper Goods": {
+          "precision": 0.5833333333333334,
+          "recall": 0.7222222222222222,
+          "f1-score": 0.6453900709219859,
+          "support": 252.0
+        },
+        "Home": {
+          "precision": 0.5935251798561151,
+          "recall": 0.5871886120996441,
+          "f1-score": 0.590339892665474,
+          "support": 843.0
+        },
+        "Home/Home D\u00e9cor": {
+          "precision": 0.6710280373831776,
+          "recall": 0.701171875,
+          "f1-score": 0.6857688634192932,
+          "support": 1024.0
+        },
+        "Home/Kitchen & Dining": {
+          "precision": 0.7290192113245703,
+          "recall": 0.8082959641255605,
+          "f1-score": 0.7666135034556087,
+          "support": 892.0
+        },
+        "Kids": {
+          "precision": 0.7684659090909091,
+          "recall": 0.7431318681318682,
+          "f1-score": 0.755586592178771,
+          "support": 728.0
+        },
+        "Kids/Boys (4+)": {
+          "precision": 0.5894039735099338,
+          "recall": 0.5943238731218697,
+          "f1-score": 0.5918536990856192,
+          "support": 599.0
+        },
+        "Kids/Boys 0-24 Mos": {
+          "precision": 0.6604068857589984,
+          "recall": 0.6752,
+          "f1-score": 0.6677215189873418,
+          "support": 625.0
+        },
+        "Kids/Boys 2T-5T": {
+          "precision": 0.5993485342019544,
+          "recall": 0.629059829059829,
+          "f1-score": 0.6138448707256047,
+          "support": 585.0
+        },
+        "Kids/Girls (4+)": {
+          "precision": 0.5827814569536424,
+          "recall": 0.567741935483871,
+          "f1-score": 0.5751633986928104,
+          "support": 620.0
+        },
+        "Kids/Girls 0-24 Mos": {
+          "precision": 0.6987087517934003,
+          "recall": 0.6698762035763411,
+          "f1-score": 0.6839887640449438,
+          "support": 727.0
+        },
+        "Kids/Girls 2T-5T": {
+          "precision": 0.6624113475177305,
+          "recall": 0.6234979973297731,
+          "f1-score": 0.6423658872077029,
+          "support": 749.0
+        },
+        "Kids/Toys": {
+          "precision": 0.7892542843909217,
+          "recall": 0.7263427109974424,
+          "f1-score": 0.7564927857935627,
+          "support": 2346.0
+        },
+        "Men": {
+          "precision": 0.6784313725490196,
+          "recall": 0.6851485148514852,
+          "f1-score": 0.6817733990147783,
+          "support": 505.0
+        },
+        "Men/Athletic Apparel": {
+          "precision": 0.6415094339622641,
+          "recall": 0.6126126126126126,
+          "f1-score": 0.6267281105990783,
+          "support": 444.0
+        },
+        "Men/Men's Accessories": {
+          "precision": 0.6289237668161435,
+          "recall": 0.7391304347826086,
+          "f1-score": 0.6795881284070261,
+          "support": 759.0
+        },
+        "Men/Shoes": {
+          "precision": 0.7399438727782974,
+          "recall": 0.8532901833872708,
+          "f1-score": 0.7925851703406813,
+          "support": 927.0
+        },
+        "Men/Sweats & Hoodies": {
+          "precision": 0.5611111111111111,
+          "recall": 0.6011904761904762,
+          "f1-score": 0.5804597701149425,
+          "support": 336.0
+        },
+        "Men/Tops": {
+          "precision": 0.7106710671067107,
+          "recall": 0.7718040621266428,
+          "f1-score": 0.7399770904925544,
+          "support": 837.0
+        },
+        "Other": {
+          "precision": 0.6579804560260586,
+          "recall": 0.645367412140575,
+          "f1-score": 0.6516129032258065,
+          "support": 313.0
+        },
+        "Other/Books": {
+          "precision": 0.7091988130563798,
+          "recall": 0.7563291139240507,
+          "f1-score": 0.7320061255742726,
+          "support": 316.0
+        },
+        "Other/Daily & Travel items": {
+          "precision": 0.6490196078431373,
+          "recall": 0.7118279569892473,
+          "f1-score": 0.678974358974359,
+          "support": 465.0
+        },
+        "Other/Office supplies": {
+          "precision": 0.7567567567567568,
+          "recall": 0.7887323943661971,
+          "f1-score": 0.7724137931034483,
+          "support": 426.0
+        },
+        "Other/Other": {
+          "precision": 0.17888563049853373,
+          "recall": 0.18944099378881987,
+          "f1-score": 0.18401206636500755,
+          "support": 322.0
+        },
+        "Sports & Outdoors": {
+          "precision": 0.5472972972972973,
+          "recall": 0.54,
+          "f1-score": 0.5436241610738255,
+          "support": 450.0
+        },
+        "Sports & Outdoors/Exercise": {
+          "precision": 0.6834319526627219,
+          "recall": 0.7107692307692308,
+          "f1-score": 0.6968325791855203,
+          "support": 325.0
+        },
+        "Sports & Outdoors/Fan Shop": {
+          "precision": 0.5893536121673004,
+          "recall": 0.6078431372549019,
+          "f1-score": 0.5984555984555985,
+          "support": 255.0
+        },
+        "Vintage & Collectibles": {
+          "precision": 0.34023285899094435,
+          "recall": 0.3108747044917258,
+          "f1-score": 0.3248919085855466,
+          "support": 846.0
+        },
+        "Vintage & Collectibles/Antique": {
+          "precision": 0.42323651452282157,
+          "recall": 0.4112903225806452,
+          "f1-score": 0.4171779141104294,
+          "support": 248.0
+        },
+        "Vintage & Collectibles/Collectibles": {
+          "precision": 0.4628099173553719,
+          "recall": 0.4745762711864407,
+          "f1-score": 0.4686192468619247,
+          "support": 236.0
+        },
+        "Vintage & Collectibles/Toy": {
+          "precision": 0.3993993993993994,
+          "recall": 0.4463087248322148,
+          "f1-score": 0.4215530903328051,
+          "support": 298.0
+        },
+        "Vintage & Collectibles/Trading Cards": {
+          "precision": 0.7575757575757576,
+          "recall": 0.8555133079847909,
+          "f1-score": 0.8035714285714286,
+          "support": 263.0
+        },
+        "Women": {
+          "precision": 0.8092783505154639,
+          "recall": 0.7336448598130841,
+          "f1-score": 0.7696078431372549,
+          "support": 214.0
+        },
+        "Women/Athletic Apparel": {
+          "precision": 0.830548414738646,
+          "recall": 0.7727725732509467,
+          "f1-score": 0.8006195147134745,
+          "support": 5017.0
+        },
+        "Women/Coats & Jackets": {
+          "precision": 0.6921985815602837,
+          "recall": 0.7960848287112561,
+          "f1-score": 0.7405159332321699,
+          "support": 613.0
+        },
+        "Women/Dresses": {
+          "precision": 0.8610822060353798,
+          "recall": 0.8902635825712749,
+          "f1-score": 0.8754297804813541,
+          "support": 1859.0
+        },
+        "Women/Jeans": {
+          "precision": 0.7775193798449612,
+          "recall": 0.7633181126331812,
+          "f1-score": 0.7703533026113671,
+          "support": 1314.0
+        },
+        "Women/Jewelry": {
+          "precision": 0.9071986123156982,
+          "recall": 0.9056277056277057,
+          "f1-score": 0.9064124783362218,
+          "support": 2310.0
+        },
+        "Women/Other": {
+          "precision": 0.22598870056497175,
+          "recall": 0.13559322033898305,
+          "f1-score": 0.1694915254237288,
+          "support": 295.0
+        },
+        "Women/Pants": {
+          "precision": 0.5207100591715976,
+          "recall": 0.5146198830409356,
+          "f1-score": 0.5176470588235295,
+          "support": 342.0
+        },
+        "Women/Shoes": {
+          "precision": 0.9130019120458891,
+          "recall": 0.9083703233988586,
+          "f1-score": 0.910680228862047,
+          "support": 3154.0
+        },
+        "Women/Skirts": {
+          "precision": 0.8059701492537313,
+          "recall": 0.875,
+          "f1-score": 0.8390677025527192,
+          "support": 432.0
+        },
+        "Women/Sweaters": {
+          "precision": 0.741869918699187,
+          "recall": 0.7855093256814921,
+          "f1-score": 0.7630662020905923,
+          "support": 1394.0
+        },
+        "Women/Swimwear": {
+          "precision": 0.8848728246318608,
+          "recall": 0.8836898395721925,
+          "f1-score": 0.8842809364548495,
+          "support": 748.0
+        },
+        "Women/Tops & Blouses": {
+          "precision": 0.8278223901747757,
+          "recall": 0.806674338319908,
+          "f1-score": 0.8171115514628745,
+          "support": 4345.0
+        },
+        "Women/Underwear": {
+          "precision": 0.8591450595655221,
+          "recall": 0.8929351784413693,
+          "f1-score": 0.8757142857142857,
+          "support": 1373.0
+        },
+        "Women/Women's Accessories": {
+          "precision": 0.8240680183126227,
+          "recall": 0.7321324811156305,
+          "f1-score": 0.7753846153846153,
+          "support": 1721.0
+        },
+        "Women/Women's Handbags": {
+          "precision": 0.8532460447354064,
+          "recall": 0.8395061728395061,
+          "f1-score": 0.8463203463203464,
+          "support": 1863.0
+        },
+        "accuracy": 0.7768016403554103,
+        "macro avg": {
+          "precision": 0.6734636984953876,
+          "recall": 0.6902022650701929,
+          "f1-score": 0.6807614752518388,
+          "support": 59987.0
+        },
+        "weighted avg": {
+          "precision": 0.7778468682363902,
+          "recall": 0.7768016403554103,
+          "f1-score": 0.7766006905154149,
+          "support": 59987.0
+        }
+      }
+    }
+  },
+  "selection_rule": "Highest validation weighted F1 at variable-depth category level; macro F1 then accuracy break ties.",
+  "selected_model": "Linear SVM",
+  "saved_artifacts": [
+    "tfidf_vectorizer.joblib",
+    "hierarchical_model.joblib"
+  ]
+}

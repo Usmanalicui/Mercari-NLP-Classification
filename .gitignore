@@ -1,0 +1,9 @@
+.venv/
+.presentation-build/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+Price Suggestion Challange.tsv
+train.tsv
+test.tsv
+*.log
